@@ -1,0 +1,13 @@
+class Reverse-Array-using-Stack {
+    public void reverseArray(int[] arr) {
+        Stack<Integer> st=new Stack<>();
+        for(int e : arr){
+            st.push(e);
+        }
+        int i=0;
+        while(!st.isEmpty()){
+            arr[i]=st.pop();
+            i++;
+        }
+    }
+}
